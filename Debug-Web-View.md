@@ -16,3 +16,5 @@ builder.setPositiveButton("Ok", new DialogInterface.OnClickListener() {
 AlertDialog alert = builder.create();
 alert.show();
 ```
+
+Check out https://github.com/Adnuntius/android_sdk_examples/blob/master/simple/app/src/main/java/com/adnuntius/simple/MainActivity.java for how its used.
