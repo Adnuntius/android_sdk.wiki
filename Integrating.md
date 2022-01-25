@@ -118,7 +118,7 @@ The AdRequest class supports specifying a single ad unit, key values and categor
 
 Due to the nature of the Android webview implementation its possible to receive an onComplete() with an adCount > 0, but then receive an onFailure.
 
-### Examples
+## Examples
 
 An example app is available here: https://github.com/Adnuntius/android_sdk_examples
 
