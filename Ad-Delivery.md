@@ -1,5 +1,3 @@
-## Ad Delivery
-
 Embed ads into your app using the AdnuntiusAdWebView.
 
 ### Add the AdnuntiusAdWebView to your xml layout file:
@@ -14,7 +12,7 @@ Embed ads into your app using the AdnuntiusAdWebView.
         tools:ignore="MissingConstraints" />
 ```
 
-### Load Ad
+## Load Ad
 
 In the Activity class load the web view in the onCreate (after calling setContentView), and then load the ad in the onResume, this will ensure that ads are reloaded when the app is paused and resumed.
 
@@ -49,7 +47,7 @@ A basic api for simple ad integrations, uses adn.js internally to render the ad 
     }
 ```
 
-#### Close View from Layout
+### Close View from Layout
 
 Its now possible to close a web view from an adnuntius layout via javascript.
 
@@ -70,7 +68,7 @@ And the corresponding method in the CompletionHandler:
    }
 ```
 
-#### Live Preview support
+### Live Preview support
 
 This is probably mostly useful for development, but if you want to force a line item / creative combo to appear in your web view.
 
@@ -84,7 +82,7 @@ let config = [
                 .addKeyValue("version", "4.3");
 ```
 
-#### Parent parameter configuration
+### Parent parameter configuration
 
 Possible to configure parent request parameters such as userId, sessionId and consentString into an ad request.
 
@@ -110,11 +108,11 @@ let config = [
                 .addKeyValue("version", "4.3");
 ```
 
-#### Limitations
+### Limitations
 
 The AdRequest class supports specifying a single ad unit, key values and categories only.
 
-#### Gotchas
+### Gotchas
 
 Due to the nature of the Android webview implementation its possible to receive an onComplete() with an adCount > 0, but then receive an onFailure.
 
