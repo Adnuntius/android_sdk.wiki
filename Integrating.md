@@ -1,5 +1,3 @@
-# Integrating
-
 ## Ad Delivery
 
 Embed ads into your app using the AdnuntiusAdWebView.
