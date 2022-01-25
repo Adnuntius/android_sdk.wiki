@@ -1,5 +1,3 @@
-# Adnuntius Data
-
 A new DataClient is available to generate sync, profile update (aka visitor) and page events to adnuntius data.
 
 Refer to https://docs.adnuntius.com/adnuntius-data/api-documentation/http
