@@ -1,5 +1,6 @@
 # Gradle Dependency
 
+```
 repositories {
         google()
         mavenCentral()
@@ -9,7 +10,10 @@ repositories {
             url "https://oss.sonatype.org/content/repositories/snapshots/"
         }
     }
+```
 
 Add a dependency to your build.gradle file:
 
-implementation 'com.adnuntius.android.sdk:1.4.7'
+```
+implementation 'com.adnuntius.android.sdk:1.4.8'
+```
