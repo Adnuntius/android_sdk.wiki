@@ -16,7 +16,10 @@ this.scrollView.getViewTreeObserver().addOnScrollChangedListener(new ViewTreeObs
 
                 if(Rect.intersects(scrollBounds, bounds)) {
                     scrollView.getViewTreeObserver().removeOnScrollChangedListener(this);
-                    loadAd();
+                    
+                    AdRequest request = new AdRequest("000000000006f450")
+                            .addKeyValue("version", "4.3");
+                    adView2.loadAd(request, info -> {});
                 }
             }
         });
