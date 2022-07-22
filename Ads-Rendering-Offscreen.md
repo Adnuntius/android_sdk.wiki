@@ -2,7 +2,7 @@ A known issue with the Adnuntius Android SDK, is if you call loadAd on an Adnunt
 
 Unfortunately this is a product of using the WkWebView android component and the IntersectionObserver registering the ad as being visible even though it is not.
 
-We are considering ways we might make this better supported in the SDK itself, but at the moment this is something you will need to handle yourself.  One option is a implementing a `OnScrollChangedListener` on a scrollview which has your adnuntius web views, and not calling loadAd until the webview intersects with the visible scrollview:
+We are considering ways we might make this better supported in the SDK itself, but at the moment this is something you will need to handle yourself.  One option is implementing a `OnScrollChangedListener` on a scrollview which has your AdnuntiusWebView(s) and not calling loadAd until the webview intersects with the visible scrollview:
 
 ```
 this.scrollView.getViewTreeObserver().addOnScrollChangedListener(new ViewTreeObserver.OnScrollChangedListener() {
