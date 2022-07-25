@@ -1,6 +1,6 @@
-A known issue with the Adnuntius Android SDK, is if you call loadAd on an AdnuntiusWebView which is not currently visible in the viewport, the ad renders and will generate viewable and visible events.
+A known issue with the Adnuntius Android SDK is if you call loadAd on an AdnuntiusWebView which is not currently visible within the viewport, the ad will render and generate viewable and visible events.
 
-Unfortunately this is a product of using the WkWebView android component and the IntersectionObserver registering the ad as being visible even though it is not.
+This happens because the content within the WkWebView can only know if it is visible within the WkWebView, not whether the WkWebView itself is visible. So if the ad is visible within the WkWebView but the WkWebView is off-screen within the app, the ad registers a visible and/or viewable event.
 
 We are considering ways we might make this better supported in the SDK itself, but at the moment this is something you will need to handle yourself.  One option is implementing a `OnScrollChangedListener` on a scrollview which has your AdnuntiusWebView(s) and not calling loadAd until the webview intersects with the visible scrollview:
 
