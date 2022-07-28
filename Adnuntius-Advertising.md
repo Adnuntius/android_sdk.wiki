@@ -1,4 +1,10 @@
-Embed ads into your app using the AdnuntiusAdWebView.
+# Visible and Viewable event changes in 1.10.0
+
+The way the SDK generates visible and viewable events is changing starting with SDK version 1.10.0
+
+https://github.com/Adnuntius/ios_sdk/wiki/Visible-and-Viewable-Event-Handling
+
+# Embed ads into your app using the AdnuntiusAdWebView.
 
 ### Add the AdnuntiusAdWebView to your xml layout file
 
