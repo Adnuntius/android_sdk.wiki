@@ -25,22 +25,23 @@ A basic api for simple ad integrations, uses adn.js internally to render the ad 
     protected void onResume() {
         super.onResume();
         AdRequest request = new AdRequest("000000000006f450")
-                .setWidth(300)
-                .setHeight(200)
                 .noCookies()
                 .addKeyValue("version", "4.3");
 
-        adView.loadAd(request,
-            new CompletionHandler() {
+        adView.loadAd(request, false,
+            new LoadAdHandler() {
                 @Override
-                public void onComplete(int adCount) {
-                    if (adCount == 0) {
-                        // do something where no ad matches
-                    }
+                public void onAdResponse(AdnuntiusAdWebView view, AdResponseInfo info) {
+                    
+                }
+
+                @Override
+                public void onNoAdResponse(AdnuntiusAdWebView view) {
+                    // do something where no ad matches
                 }
             
                 @Override
-                public void onFailure(String error) {
+                public void onFailure(AdnuntiusAdWebView view, String error) {
                    // do something on failure
                 }
             });
@@ -59,11 +60,11 @@ if (typeof parent.adnSdkHandler != "undefined") {
 }
 ```
 
-And the corresponding method in the CompletionHandler:
+And the corresponding method in the LoadAdHandler:
 
 ```java
    @Override
-   public void onClose() {
+   public void onLayoutCloseView(AdnuntiusAdWebView view) {
         finish();
    }
 ```
@@ -97,8 +98,6 @@ You can also specify other parent request parameters, such as gdpr:
 ```java
 let config = [
     AdRequest request = new AdRequest("000000000006f450")
-                .setWidth(300)
-                .setHeight(200)
                 .livePreview("line item id", "creative id")
                 .userId("some user id")
                 .sessionId("some user id")
@@ -107,14 +106,6 @@ let config = [
                 .noCookies()
                 .addKeyValue("version", "4.3");
 ```
-
-### Limitations
-
-The AdRequest class supports specifying a single ad unit, key values and categories only.
-
-### Gotchas
-
-Due to the nature of the Android webview implementation its possible to receive an onComplete() with an adCount > 0, but then receive an onFailure.
 
 ## Examples
 
