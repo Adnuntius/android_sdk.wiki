@@ -1,6 +1,6 @@
 Embed ads into your app using the AdnuntiusAdWebView.
 
-### Add the AdnuntiusAdWebView to your xml layout file:
+### Add the AdnuntiusAdWebView to your xml layout file
 
 ```xml
 <com.adnuntius.android.sdk.AdnuntiusAdWebView
