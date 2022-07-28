@@ -15,5 +15,5 @@ repositories {
 Add a dependency to your build.gradle file:
 
 ```
-implementation 'com.adnuntius.android.sdk:1.4.8'
+implementation 'com.adnuntius.android.sdk:1.7.0'
 ```
