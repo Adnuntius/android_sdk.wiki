@@ -1,8 +1,8 @@
 # Visible and Viewable event changes in 1.10.0
 
-The way the SDK generates visible and viewable events is changing starting with SDK version 1.10.0
+The way the SDK generates visible and viewable events is changing starting with SDK version 1.7.0
 
-https://github.com/Adnuntius/ios_sdk/wiki/Visible-and-Viewable-Event-Handling
+https://github.com/Adnuntius/android_sdk/wiki/Visible-and-Viewable-Event-Handling
 
 # Embed ads into your app using the AdnuntiusAdWebView.
 
@@ -80,7 +80,7 @@ And the corresponding method in the LoadAdHandler:
 This is probably mostly useful for development, but if you want to force a line item / creative combo to appear in your web view.
 
 ```java
-let config = [
+
     AdRequest request = new AdRequest("000000000006f450")
                 .setWidth(300)
                 .setHeight(200)
@@ -102,7 +102,6 @@ These values are passed onto the ad server request.
 You can also specify other parent request parameters, such as gdpr:
 
 ```java
-let config = [
     AdRequest request = new AdRequest("000000000006f450")
                 .livePreview("line item id", "creative id")
                 .userId("some user id")
